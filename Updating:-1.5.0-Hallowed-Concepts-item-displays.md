@@ -6,7 +6,7 @@ Anyways, if your character existed before the 1.5.0 (Hallowed Concepts DLC) upda
 Now's a good time to move to that
 
 ## Do not just use CharacterFixer
-CharacterFixer is a mod that destroys your game load times in order to fix old survivors by immediately loading all items and display prefabs into memory so they can be used the old way. Again, this is terrible for game load times, and we should very much move past that item display method.
+CharacterFixer is a mod that will horribly bloat your game load times in order to fix old survivors by immediately loading all items and display prefabs into memory so they can be used the old way. Again, this is terrible for game load times, and we should very much move past that item display method.
 
 ## IDRSJsonLoader
 We will be using the mods [IDRSJsonLoader](https://thunderstore.io/c/riskofrain2/p/KingEnderBrine/IDRSJsonLoader/) and [Item Display Placement Helper](https://thunderstore.io/c/riskofrain2/p/KingEnderBrine/ItemDisplayPlacementHelper/) by KingEnderBrine.
