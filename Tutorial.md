@@ -335,13 +335,7 @@ Now, all you need to do is install that tool, run the game, press `F2` on the ma
 
 Seriously, this section would've been a lot longer without that tool.
 
-#### What is
-- The code responsible for setting it up can be found back up top near your bodyInfo and customRendererInfos:  
-![image](https://github.com/ArcPh1r3/HenryTutorial/assets/53384824/7da135ba-faca-4cf1-87f8-88dde837fd51)   
-All of the initialization is handled in `CharacterBase`. If you don't want displays yet, simply set that to null.  
-
-- Go into the `HenryItemDisplays` class and all the Item Display Rules have been generated.  
-If you want to generate these rules yourself, or the game has updated and you want to generate the remaining rules, see the `Modules.ItemDisplayCheck` class.
+And all that was written before the absolute madman did it yet again, and now streamlined the entire loading process too.
 
 #### ChildLocator
 
@@ -352,18 +346,31 @@ You'll notice Henry has a bunch of entries on his ChildLocator for his various b
 - Even if your bones are named differently, I recommend naming the child locator entries for your main body parts (arms, legs, head, chest) the same as henry's
   - There are a few spots in the game where some code is looking for these names
 #### How do
-- In the template's `HenryItemDisplays`, all items are initialized with the "Chest" child, so make sure you have an entry in your child locator called "Chest".
-- Head to the top of the `HenryItemDisplays` class and copy this block here:  
-![image](https://github.com/ArcPh1r3/HenryTutorial/assets/53384824/fbee5e32-c5b8-4bd2-8d50-ef5e9ac8a3b2)
 - Run the game, and in the Item Display Placement Helper mod:
-  - select any character on the top left
-  - select any item display on the middle left
-  - select one of the display prefabs on the right
-  - click this cog:  
-  ![image](https://github.com/ArcPh1r3/HenryTutorial/assets/53384824/0381948c-d8c9-4275-8dc4-e728e8199fe1)
-  - paste the block you copied above into the `custom` field
+- Henry should have a set of item displays ready, as expected, copied from commando. If you do not have displays, or are missing displays, see the next section
+1. select your character
+2. edit your displays
+3. when you're done, click the export button  
+    <img width="300" alt="the export button on the far right of the little row of buttons" src="https://github.com/user-attachments/assets/e13992e4-de22-4ac6-a59f-d8442dc0d751" />
+4. you will export a file of type `.idrsjson`. make sure that ships with your mod, and IDRSJsonLoader mod will automatically load it and apply it to your body 
 
-You're good to start setting your item displays!
+#### New Item Displays
+If your item displays are not showing up, it could be one of two things:
+- Reason #1: they simply weren't set up, either new body or an update has added more items
+- Reason #2: they were set up, and they are pointed to the wrong ChildLocator entry, as outlined in a previous section.
+
+If it's Reason #1, simply steal item display setups from other characters
+1. select a vanilla character. I would recommend Loader
+2. export their displays, as outlined above
+3. select your character
+4. use that file to import displays onto your idrs. When you do this, choose Add or Update Groups
+    <img width="600" alt="dialog" src="https://github.com/user-attachments/assets/723d5a73-ba59-4a69-87d4-19b82562cd14" />
+
+Now you should go through your item displays. Chances are, a lot of them are not properly set up, due to Reason #2
+
+To fix Reason #2 you can either add a child locator entry that it wants in unity, or you can point the item display rule to a new child locator entry by messing with it on the right.
+
+Item displays are a ton of work, but they're absolutely worth it. Huge props for going through the effort.
 
 ## 6. Unlockables And Achievements
 I know you're just here for Mastery Unlocks.
