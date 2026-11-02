@@ -361,12 +361,14 @@ If your item displays are not showing up, it could be one of two things:
 - Reason #1: they simply weren't set up, either new body or an update has added more items
 - Reason #2: they were set up, and they are pointed to the wrong ChildLocator entry, as outlined in a previous section.
 
-If it's Reason #1, simply steal item display setups from other characters
+If it's Reason #1, simply steal item display setups from other characters  
+0. If you already had item displays you want to keep, export your set, and hold on to them somewhere
 1. select a vanilla character. I would recommend Loader
 2. export their displays, as outlined above
 3. select your character
 4. use that file to import displays onto your idrs. When you do this, choose Add or Update Groups
     <img width="600" alt="dialog" src="https://github.com/user-attachments/assets/723d5a73-ba59-4a69-87d4-19b82562cd14" />
+5. now if you had previous displays you wanted to keep, re-import them over your new set using Add or Update Groups again.
 
 Now you should go through your item displays. Chances are, a lot of them are not properly set up, due to Reason #2
 
