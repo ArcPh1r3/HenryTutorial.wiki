@@ -27,7 +27,9 @@ The important things to note are to set `Apply Scalings` to `FBX All`, and turn 
 
 ## Setting up your character prefab in Unity
 
-You're gonna want Unity version 2021.3.33f1, the one Risk of Rain 2 currently uses. Download [here](https://unity3d.com/get-unity/download/archive)
+You're gonna want Unity version 2021.3.33f1, the one Risk of Rain 2 uses*. Download [here](https://unity3d.com/get-unity/download/archive).  
+(If you have unity 2021.3.45f1, that will work too, just update the project when it asks.)
+> (Temporarily for now I am keeping the project on 2021.3.33f1 for back compat. As of Hallowed Concepts, 2021.3.45f1 is the correct version, but such a small minor version bump does not affect the mod building at all.)
 
 Once you have this, if you haven't already, grab Henry's Unity project from the repo. This is recommended over creating a new one so that you can use Henry as a reference as well as add several scripts I've included to make things easier.
 
